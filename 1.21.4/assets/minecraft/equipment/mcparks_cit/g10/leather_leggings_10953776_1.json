@@ -2,13 +2,13 @@
   "layers": {
     "humanoid_leggings": [
       {
-        "texture": "minecraft:mcparks_cit/ae243f65fe2c2e7594a096c721a19531087ec8487049ba03075e54301cf3b68b",
+        "texture": "minecraft:mcparks_cit/84c762dbb19ae2aaeeff3212f5152cf886e551eb85b96d4d0210d158025e160f",
         "dyeable": {
           "color_when_undyed": -6265536
         }
       },
       {
-        "texture": "minecraft:mcparks_cit/ae243f65fe2c2e7594a096c721a19531087ec8487049ba03075e54301cf3b68b"
+        "texture": "minecraft:mcparks_cit/84c762dbb19ae2aaeeff3212f5152cf886e551eb85b96d4d0210d158025e160f"
       }
     ]
   }

@@ -8554,7 +8554,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "misc/presenticon",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8569,7 +8569,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "misc/earlsquirrel",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8584,7 +8584,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "misc/christmastree",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8599,7 +8599,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "misc/hanukkah",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8614,7 +8614,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "misc/snowman",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8629,7 +8629,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "misc/mickeysanta",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8644,7 +8644,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "misc/datapadicon",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8659,7 +8659,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "misc/hiddenmickeys_ge",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",

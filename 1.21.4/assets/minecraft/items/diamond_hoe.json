@@ -22204,7 +22204,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "merch/hats/misc/holidaybobble",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22219,7 +22219,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "merch/toys/lil_ringring_mint",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22234,7 +22234,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "merch/toys/lil_ringring_pink",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22249,7 +22249,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "food/popcornbuckets/lil_ringring_grey",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22264,7 +22264,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "food/burrito",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22279,7 +22279,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "food/loaded_dorito",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22294,7 +22294,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "food/onionring",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22309,7 +22309,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "food/steak_plate",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22324,7 +22324,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "merch/toys/earlthesquirrel",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22339,7 +22339,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "vehicles/wdw/bus/door",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22354,7 +22354,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "vehicles/wdw/bus/wheel",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",

@@ -2,13 +2,13 @@
   "layers": {
     "humanoid": [
       {
-        "texture": "minecraft:mcparks_cit/a8407183fad1f91695895e4e522d7ab5c7e53b5152fb882b6e0e7d9fbf971b7b",
+        "texture": "minecraft:mcparks_cit/d1afea0b952454c9df53032d3a2417eb768d0cb9436514612faf0e126bd3cafc",
         "dyeable": {
           "color_when_undyed": -6265536
         }
       },
       {
-        "texture": "minecraft:mcparks_cit/a8407183fad1f91695895e4e522d7ab5c7e53b5152fb882b6e0e7d9fbf971b7b"
+        "texture": "minecraft:mcparks_cit/d1afea0b952454c9df53032d3a2417eb768d0cb9436514612faf0e126bd3cafc"
       }
     ]
   }

@@ -732,6 +732,11 @@
     },
     {
       "type": "directory",
+      "source": "merch/christmas/lil_ringring",
+      "prefix": "merch/christmas/lil_ringring/"
+    },
+    {
+      "type": "directory",
       "source": "merch/christmas/santa",
       "prefix": "merch/christmas/santa/"
     },

@@ -5239,7 +5239,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_axe",
+                                                                     "model":  "vehicles/dl/dlspacemountain",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
