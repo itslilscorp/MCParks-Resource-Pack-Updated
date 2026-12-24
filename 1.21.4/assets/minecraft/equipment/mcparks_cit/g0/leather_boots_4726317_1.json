@@ -1,0 +1,15 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "minecraft:mcparks_cit/e07947ea338ea8bc278342eef9a10dc406b684b8788afd8a7243c1cfbf9872df",
+        "dyeable": {
+          "color_when_undyed": -6265536
+        }
+      },
+      {
+        "texture": "minecraft:mcparks_cit/e07947ea338ea8bc278342eef9a10dc406b684b8788afd8a7243c1cfbf9872df"
+      }
+    ]
+  }
+}

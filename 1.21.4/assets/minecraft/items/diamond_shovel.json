@@ -8674,7 +8674,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/park",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8689,7 +8689,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/batm",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8704,7 +8704,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/celestialpark",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8719,7 +8719,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/constellationc",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8734,7 +8734,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/curseofwerewolf",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8749,7 +8749,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/darkuniverse",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8764,7 +8764,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/dragonracerrally",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8779,7 +8779,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/fyredrill",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8794,7 +8794,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/hiccups",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8809,7 +8809,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/isleofberk",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8824,7 +8824,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/lecirque",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8839,7 +8839,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/mariokart",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8854,7 +8854,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/minecartmadness",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8869,7 +8869,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/ministryofmagic",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8884,7 +8884,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/monstersunchained",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8899,7 +8899,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/snw",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8914,7 +8914,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/stardust",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8929,7 +8929,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/untrainabledragon",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8944,7 +8944,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "attractions/uor/epic/yoshi",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8959,7 +8959,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "shows/starwars",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8974,7 +8974,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "resorts/grandhelios",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -8989,7 +8989,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "resorts/terraluna",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -9004,7 +9004,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_shovel",
+                                                                     "model":  "resorts/stellanova",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",

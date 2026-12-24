@@ -1,1 +1,1 @@
-{"parent":"backpacks/backpack","textures":{"5":"block/black_concrete_powder","6":"block/green_concrete_powder","7":"block/light_gray_concrete_powder","9":"block/brown_concrete_powder","particle":"block/black_concrete_powder"}}
+{"parent":"backpacks/backpack","textures":{"0":"backpacks/solids/green","1":"misc/transparent","particle":"backpacks/solids/green"}}

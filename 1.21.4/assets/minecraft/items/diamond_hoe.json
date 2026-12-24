@@ -8689,7 +8689,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "backpacks/heimlichbackpack",
+                                                                     "model":  "backpacks/heimlich",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -13414,7 +13414,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "misc/violin",
+                                                                     "model":  "misc/orchestra/violin",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22369,7 +22369,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "vehicles/dlp/railroad/ck_holiday_engine",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22384,7 +22384,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "vehicles/dlp/railroad/tender_2",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22399,7 +22399,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "vehicles/dlp/railroad/dlprr_car_1",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22414,7 +22414,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "vehicles/dlp/railroad/dlprr_car_2",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22429,7 +22429,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "vehicles/dlp/railroad/dlprr_car_3",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22444,7 +22444,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "vehicles/dlp/railroad/dlprr_car_4",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22459,7 +22459,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "backpacks/bluey",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22474,7 +22474,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "backpacks/bingo",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22489,7 +22489,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "backpacks/muffin",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22504,7 +22504,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "vehicles/dlp/railroad/wf_cody_engine",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22519,7 +22519,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "vehicles/dlp/railroad/tender_1",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22534,7 +22534,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "misc/orchestra/doublebass",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22549,7 +22549,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "misc/orchestra/cello",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22564,7 +22564,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "misc/orchestra/harp",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22579,7 +22579,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "misc/orchestra/bow",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22594,7 +22594,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "misc/orchestra/tuba",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22609,7 +22609,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "misc/orchestra/frenchhorn",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22624,7 +22624,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "misc/orchestra/trombone",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",
@@ -22639,7 +22639,7 @@
                                   {
                                       "model":  {
                                                     "on_false":  {
-                                                                     "model":  "item/diamond_hoe",
+                                                                     "model":  "misc/orchestra/trombone_slide",
                                                                      "type":  "model"
                                                                  },
                                                     "property":  "damaged",

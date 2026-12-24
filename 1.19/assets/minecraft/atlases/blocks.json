@@ -67,6 +67,11 @@
     },
     {
       "type": "directory",
+      "source": "attractions/uor/epic",
+      "prefix": "attractions/uor/epic/"
+    },
+    {
+      "type": "directory",
       "source": "attractions/uor/ioa",
       "prefix": "attractions/uor/ioa/"
     },
@@ -112,8 +117,18 @@
     },
     {
       "type": "directory",
+      "source": "backpacks/characters",
+      "prefix": "backpacks/characters/"
+    },
+    {
+      "type": "directory",
       "source": "backpacks/portahooty",
       "prefix": "backpacks/portahooty/"
+    },
+    {
+      "type": "directory",
+      "source": "backpacks/solids",
+      "prefix": "backpacks/solids/"
     },
     {
       "type": "directory",
@@ -297,6 +312,11 @@
     },
     {
       "type": "directory",
+      "source": "clothing/drdoom",
+      "prefix": "clothing/drdoom/"
+    },
+    {
+      "type": "directory",
       "source": "clothing/epcot_skins",
       "prefix": "clothing/epcot_skins/"
     },
@@ -354,6 +374,11 @@
       "type": "directory",
       "source": "clothing/hm",
       "prefix": "clothing/hm/"
+    },
+    {
+      "type": "directory",
+      "source": "clothing/httydepic",
+      "prefix": "clothing/httydepic/"
     },
     {
       "type": "directory",
@@ -1052,6 +1077,11 @@
     },
     {
       "type": "directory",
+      "source": "misc/orchestra",
+      "prefix": "misc/orchestra/"
+    },
+    {
+      "type": "directory",
       "source": "misc/pixar_place",
       "prefix": "misc/pixar_place/"
     },
@@ -1244,6 +1274,11 @@
       "type": "directory",
       "source": "vehicles/dlp/caseyjr",
       "prefix": "vehicles/dlp/caseyjr/"
+    },
+    {
+      "type": "directory",
+      "source": "vehicles/dlp/railroad",
+      "prefix": "vehicles/dlp/railroad/"
     },
     {
       "type": "directory",
